@@ -1,0 +1,37 @@
+{
+  "name": "greenpay-smartcontract",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/henrynnamani/greenpay-smartcontract.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/henrynnamani/greenpay-smartcontract/issues"
+  },
+  "homepage": "https://github.com/henrynnamani/greenpay-smartcontract#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.4",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
+    "@types/node": "^22.19.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.11",
+    "typescript": "~5.8.0",
+    "viem": "^2.38.6"
+  },
+  "type": "module",
+  "dependencies": {
+    "@celo-tools/use-contractkit": "^3.1.0",
+    "@celo/contractkit": "^10.0.2",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.3",
+    "web3": "^4.16.0"
+  }
+}
